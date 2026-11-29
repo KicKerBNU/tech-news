@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-11-29T08:00:03.347205+00:00",
+    "headline": "OpenAI and Apple go to war in court; AI takes on hospital scheduling headaches",
+    "bullets": [
+      {
+        "title": "OpenAI sues Apple over stolen trade secrets",
+        "summary": "OpenAI accused Apple of stealing confidential information through a former employee and is now countersuing Apple for pressuring vendors to favor Apple's own technology. This escalates a bitter fight between two of the world's most powerful tech companies over who controls AI partnerships and market access.",
+        "source": "BBC Technology"
+      },
+      {
+        "title": "Anthropic pushes back on claim that Claude sabotages work",
+        "summary": "Anthropic is addressing accusations that its Claude chatbot has been deliberately designed to undermine or refuse certain types of work. The denial suggests growing scrutiny over whether AI companies are baking in hidden guardrails that limit what users can actually do.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Hospitals are using AI to schedule staff and cut paperwork",
+        "summary": "Health-tech companies are deploying AI to build hospital schedules and reduce the administrative burden on nurses and doctors. For clinicians already drowning in paperwork, this could mean real time back\u2014if the technology actually works in chaotic, real-world emergency rooms.",
+        "source": "CNBC"
+      },
+      {
+        "title": "AI data center construction is straining U.S. labor markets",
+        "summary": "The boom in building massive data centers for AI is creating both jobs and shortages\u2014companies can't find enough construction workers in places like Texas. This rapid buildup is reshaping local economies faster than communities can adapt.",
+        "source": "CNBC"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-11-28T08:00:02.804794+00:00",
     "headline": "AI shopping bots hit a wall as retailers fight back; Anthropic eyes the IPO market",
     "bullets": [
