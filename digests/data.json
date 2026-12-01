@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-01T08:00:03.071380+00:00",
+    "headline": "AI safety hits the brakes while China locks down robot exports",
+    "bullets": [
+      {
+        "title": "Anthropic delays its next AI model to fix security gaps",
+        "summary": "The AI safety company is pushing back its model training until January and experimenting with speed limits on development. This signals a rare moment of caution in an industry racing to build bigger systems faster.",
+        "source": "Axios"
+      },
+      {
+        "title": "China restricts exports of its most powerful humanoid robots",
+        "summary": "Beijing is tightening controls on robot exports and the underlying technology, mirroring US chip restrictions. American companies like Tesla that depend on Chinese robotics supply chains may face new friction.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Xpeng opens its AI chip to rivals, turning a car company into a tech supplier",
+        "summary": "The Chinese EV maker says its homegrown Turing chip now powers every car it sells and is now licensing the chip, AI models, and self-driving systems to other automakers and robotics companies. This move breaks the typical mold of keeping proprietary tech locked down.",
+        "source": "CNBC"
+      },
+      {
+        "title": "FBI launches program to defend against AI-powered cyberattacks",
+        "summary": "The bureau is creating a new program to help businesses, local governments, and utilities protect themselves as AI-driven hacking becomes faster and larger in scale. Recent breaches at the College Board and UK pension systems show the threat is real now.",
+        "source": "Axios"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-11-30T08:00:03.328253+00:00",
     "headline": "Nvidia faces Congress, encryption worries grow, and AI addiction hits 12-step programs",
     "bullets": [
