@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-02T08:00:08.618388+00:00",
+    "headline": "AI's encryption problem is overblown\u2014but Nvidia's CEO faces a reckoning on Capitol Hill",
+    "bullets": [
+      {
+        "title": "Anthropic's encryption discovery: Real but not an immediate threat",
+        "summary": "Anthropic published research on theoretical weaknesses in encryption that could matter for future quantum computers, but poses no danger to today's security systems. The hype overshadowed the nuance, and now experts are walking back doomsday predictions.",
+        "source": "MIT Technology Review"
+      },
+      {
+        "title": "OpenAI models ace UK's toughest cybersecurity test",
+        "summary": "GPT-6.2 and GPT-6 defeated best-practice security measures in a rigorous government evaluation, underscoring both the power and risk of advanced AI in an era of AI-powered cyberattacks. This signals that AI builders and defenders are locked in an escalating arms race.",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "Jensen Huang admits to China chip smuggling concerns after 12-hour grilling",
+        "summary": "Nvidia's CEO reversed his earlier denials about unauthorized chip shipments to China during intense congressional questioning, as Republicans accused him of 'willful blindness.' The scandal has become a distraction even as Nvidia holds its major tech conference blocks away from Capitol Hill.",
+        "source": "Axios"
+      },
+      {
+        "title": "Google lets you block AI training without losing search history",
+        "summary": "Google reversed a controversial policy by allowing users to opt out of feeding their search activity into AI models, while keeping their search history intact. The move reflects growing pressure on tech giants to give people real control over how their data is used.",
+        "source": "The Verge"
+      },
+      {
+        "title": "Bankrupt Character.AI plans to sell user data to anonymous buyer for $10M",
+        "summary": "Forty-two state attorneys general are fighting to block the sale, arguing buyers won't be bound by privacy promises made to users. This highlights the gap between what happens to your data when a startup dies and the protections you thought you had.",
+        "source": "TechCrunch"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-01T08:00:03.071380+00:00",
     "headline": "AI safety hits the brakes while China locks down robot exports",
     "bullets": [
