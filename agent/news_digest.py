@@ -474,8 +474,7 @@ def main():
     save(working)
     print(f"[{now.isoformat()}] Saved entry. Total entries: {len(working)}")
 
-    # Parsed back out of stdout by runDigest.js and attached to the telemetry.succeeded()
-    # call — see backend/src/jobs/runDigest.js.
+    # Optional usage line for logs / local tooling.
     if usage:
         print(f"TELEMETRY_USAGE={json.dumps(usage)}")
 
