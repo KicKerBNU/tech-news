@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-04T10:10:55.862927+00:00",
+    "headline": "OpenAI stumbles on revenue, Huang faces credibility crisis, and cyberattacks are about to get much worse",
+    "bullets": [
+      {
+        "title": "OpenAI misses internal revenue targets as 2027 IPO looms",
+        "summary": "ChatGPT-maker OpenAI is falling short of its own fourth-quarter revenue goals, raising questions about growth momentum right as the company prepares to go public next year. Slower-than-expected business could reshape investor expectations and timelines for a major tech debut.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Jensen Huang's credibility takes a beating in Senate grilling",
+        "summary": "Nvidia's CEO faced intense questioning from lawmakers on both sides over chip smuggling to China, his affair with a suspected Chinese spy, and his shifting accounts of key facts. The three-hour hearing left him on the defensive as senators demanded straight answers on national security and his judgment.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Bill Gates warns cyberattacks could happen every week",
+        "summary": "Microsoft's co-founder predicts major cyberattacks will become routine headline fodder in coming years as AI makes hacking faster and cheaper. The shift raises the stakes for every organization's security posture as the bar for pulling off a destructive attack keeps dropping.",
+        "source": "Axios"
+      },
+      {
+        "title": "Microsoft data center noise lawsuit shows AI's hidden cost",
+        "summary": "Families near a Microsoft-linked New Jersey facility are suing over constant 24/7 noise and high-pitched squealing from AI servers, claiming it's destroying their quality of life. The case highlights how the physical footprint of AI infrastructure is colliding with everyday life in ways nobody anticipated.",
+        "source": "Ars Technica"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-02T08:00:08.618388+00:00",
     "headline": "AI's encryption problem is overblown\u2014but Nvidia's CEO faces a reckoning on Capitol Hill",
     "bullets": [
