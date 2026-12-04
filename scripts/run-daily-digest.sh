@@ -39,11 +39,33 @@ if [[ "${DIGEST_SKIP_LISBON_GATE:-0}" != "1" && "${1:-}" != "--force-now" ]]; th
   fi
 fi
 
+# Prefer the Frameworks Python where agent deps are installed (Homebrew python3 may lack them).
+if [[ -z "${PYTHON_BIN:-}" ]]; then
+  for candidate in \
+    /Library/Frameworks/Python.framework/Versions/3.12/bin/python3 \
+    /opt/homebrew/bin/python3 \
+    python3
+  do
+    if [[ -x "$candidate" ]] || command -v "$candidate" >/dev/null 2>&1; then
+      if "$candidate" -c "import anthropic" >/dev/null 2>&1; then
+        PYTHON_BIN="$candidate"
+        break
+      fi
+    fi
+  done
+fi
 PYTHON_BIN="${PYTHON_BIN:-python3}"
+echo "[digest] using ${PYTHON_BIN}"
 
 echo "[git] syncing master..."
 git fetch origin master
 git checkout master
+# Don't fail the digest if local WIP exists (schedule/docs edits, etc.)
+STASHED=0
+if ! git diff --quiet || ! git diff --cached --quiet || [[ -n "$(git ls-files --others --exclude-standard)" ]]; then
+  git stash push -u -m "signal-digest-autostash $(date -u +%Y%m%dT%H%M%SZ)" || true
+  STASHED=1
+fi
 git pull --ff-only origin master
 
 echo "[digest] running news_digest.py..."
@@ -67,6 +89,10 @@ if "${PYTHON_BIN}" agent/send_newsletter.py; then
   echo "[newsletter] ok"
 else
   echo "[newsletter] failed (digest was still committed)" >&2
+fi
+
+if [[ "$STASHED" == "1" ]]; then
+  git stash pop || echo "[git] stash pop had conflicts — resolve manually" >&2
 fi
 
 echo "==== done ===="

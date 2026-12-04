@@ -44,8 +44,8 @@ Mac must be awake/on around 08:00 Lisbon for the scheduled run.
 ./scripts/install-local-schedule.sh
 ```
 
-This Mac is on `America/Sao_Paulo`, so launchd fires at **04:00 and 05:00 local**; the script
-only continues when the clock in **Europe/Lisbon** is **08:00**.
+launchd on this Mac fires calendar jobs in **UTC** at **07:00 and 08:00**; the script only
+continues when the clock in **Europe/Lisbon** is **08:00** (covers winter WET and summer WEST).
 
 ### Manual run (any time)
 
