@@ -17,6 +17,7 @@ launchctl bootstrap "gui/$(id -u)" "${DEST}"
 launchctl enable "gui/$(id -u)/${LABEL}"
 
 echo "Installed ${DEST}"
-echo "Schedule: UTC 07:00 + 08:00 → script runs only at 08:00 Europe/Lisbon"
+echo "Schedule: UTC 07/08 (Lisbon 08:00) + catch-up 10/12/14/16/18 UTC"
 echo "Manual run: DIGEST_SKIP_LISBON_GATE=1 ${ROOT}/scripts/run-daily-digest.sh"
 echo "Logs: ${ROOT}/logs/"
+launchctl print "gui/$(id -u)/${LABEL}" 2>/dev/null | grep -E 'Hour|state =|runs =' | head -20 || true

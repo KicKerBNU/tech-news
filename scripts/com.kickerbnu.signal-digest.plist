@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <!--
-  On this Mac, launchd StartCalendarInterval follows UTC (not America/Sao_Paulo).
-  08:00 Europe/Lisbon =
-    - winter (WET, UTC+0): 08:00 UTC
-    - summer (WEST, UTC+1): 07:00 UTC
-  Script still gates on Europe/Lisbon hour == 08.
+  launchd calendar intervals on this Mac are UTC-based.
+  Primary Lisbon 08:00 window:
+    - winter (WET UTC+0): 08:00 UTC
+    - summer (WEST UTC+1): 07:00 UTC
+  Extra later UTC hours are same-day catch-up if the primary run was missed
+  (script no-ops once today's digests/data.json entry exists).
 -->
 <plist version="1.0">
 <dict>
@@ -29,18 +30,13 @@
 
   <key>StartCalendarInterval</key>
   <array>
-    <dict>
-      <key>Hour</key>
-      <integer>7</integer>
-      <key>Minute</key>
-      <integer>0</integer>
-    </dict>
-    <dict>
-      <key>Hour</key>
-      <integer>8</integer>
-      <key>Minute</key>
-      <integer>0</integer>
-    </dict>
+    <dict><key>Hour</key><integer>7</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Hour</key><integer>8</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Hour</key><integer>10</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Hour</key><integer>12</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Hour</key><integer>14</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Hour</key><integer>16</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Hour</key><integer>18</integer><key>Minute</key><integer>0</integer></dict>
   </array>
 
   <key>StandardOutPath</key>

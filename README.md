@@ -44,8 +44,9 @@ Mac must be awake/on around 08:00 Lisbon for the scheduled run.
 ./scripts/install-local-schedule.sh
 ```
 
-launchd on this Mac fires calendar jobs in **UTC** at **07:00 and 08:00**; the script only
-continues when the clock in **Europe/Lisbon** is **08:00** (covers winter WET and summer WEST).
+launchd fires in **UTC** at **07:00 / 08:00** (Lisbon 08:00 primary window) and again later
+(**10/12/14/16/18 UTC**) for same-day catch-up if today’s digest is still missing. The script
+no-ops once `digests/data.json` already has today’s entry.
 
 ### Manual run (any time)
 
