@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-05T08:00:04.211257+00:00",
+    "headline": "Nvidia's leadership crisis deepens as chip giant builds America's manufacturing muscle",
+    "bullets": [
+      {
+        "title": "Nvidia CEO's testimony reveals a pattern of claiming ignorance",
+        "summary": "Jensen Huang said \"I don't know\" 122 times during closed-door congressional testimony about chip smuggling and national security breaches, prompting accusations of willful blindness from lawmakers. The company later blamed poor leadership culture in an SEC filing explaining why its quarterly report was late\u2014a rare admission that its own executives may have failed to oversee critical compliance matters.",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "TSMC breaks ground on fifth Arizona chip factory as Trump reshapes supply chains",
+        "summary": "Taiwan Semiconductor Manufacturing Company opened its fifth U.S. chipmaking plant in Arizona on Friday, with President Trump and tech leaders in attendance. The move signals a major shift in global chip production away from Asia, reshoring critical manufacturing capacity that the U.S. depends on for AI and defense technology.",
+        "source": "The Verge"
+      },
+      {
+        "title": "Three chip stocks now drive nearly 40% of S&P 500 profit growth\u2014a dangerous concentration",
+        "summary": "Nvidia, Micron, and Broadcom have become so dominant in fueling market returns that a slowdown in any one of them could drag down the entire economy. This extreme reliance on three companies highlights how much Wall Street has bet its future on AI hardware succeeding without interruption.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Anthropic warns AI could lead to human extinction without government action",
+        "summary": "Billionaire investor Jaan Tallinn told the BBC he expects \"human extinction in the next few years\" unless governments act on AI safety now. The blunt warning from someone funding the world's largest AI labs underscores growing alarm among insiders that the technology is advancing faster than regulators can respond.",
+        "source": "BBC Technology"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-04T10:10:55.862927+00:00",
     "headline": "OpenAI stumbles on revenue, Huang faces credibility crisis, and cyberattacks are about to get much worse",
     "bullets": [
