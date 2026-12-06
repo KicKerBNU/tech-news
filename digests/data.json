@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-06T08:00:06.352258+00:00",
+    "headline": "AI firms discover encryption flaws; confusion and panic spread faster than the actual threat",
+    "bullets": [
+      {
+        "title": "OpenAI and Anthropic find weaknesses in internet security\u2014but say it's not an immediate crisis",
+        "summary": "The two AI companies disclosed to the NSA that they've identified flaws in the cryptography that protects internet traffic. Both firms stressed the vulnerabilities aren't an emergency threat right now, but the vague messaging has sparked wild speculation and crashed Bitcoin.",
+        "source": "The Verge"
+      },
+      {
+        "title": "Encryption panic is mostly hype and poor communication",
+        "summary": "A week of cryptic statements and silence from tech leaders has convinced people encryption is broken (it isn't). The real problem: when powerful companies talk in riddles about security, the market panics and spreads fear faster than facts.",
+        "source": "Wired"
+      },
+      {
+        "title": "AI notetakers are quietly spreading through offices\u2014with big legal risks nobody's ready for",
+        "summary": "Tools from Otter, Zoom, and others now record and transcribe meetings automatically, but companies may be breaking consent and privacy laws without realizing it. Employment lawyers are starting to flag serious exposure.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Open-source AI developers are nervous about Huang's Washington crisis",
+        "summary": "Nvidia's Jensen Huang has long championed free, open-source AI development. His credibility damage in Senate hearings has the community worried the company might pull back support for the technology.",
+        "source": "CNBC"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-05T08:00:04.211257+00:00",
     "headline": "Nvidia's leadership crisis deepens as chip giant builds America's manufacturing muscle",
     "bullets": [
