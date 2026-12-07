@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-07T08:00:06.534652+00:00",
+    "headline": "AI's hype machine meets reality as startups fail and detection tools admit their limits",
+    "bullets": [
+      {
+        "title": "Sam Altman declares we're on the edge of 'the singularity'\u2014but the company he leads just found critical security holes",
+        "summary": "OpenAI's CEO is claiming humanity is at a turning point in AI capability, even as his own firm and Anthropic disclosed weaknesses in internet encryption standards. The timing feels odd: big claims about transcendent AI paired with admissions that current systems still can't get basic security right.",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "An expensive AI app-builder shuts down and tells users to switch to its competitor",
+        "summary": "Anything, a startup that raised $100M to let people build apps with AI, is closing its product and recommending customers migrate to Replit. It's one of the first visible casualties of the AI gold rush\u2014raising questions about which tools will survive the next shakeout.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "The company selling AI-detection tools admits they're not reliable",
+        "summary": "Pangram's CEO now says the industry should stop treating AI detectors as foolproof, after his own software flagged columns written by a prominent psychotherapist who insists he didn't use AI. The confession underscores a messy problem: we don't yet have tools we can trust to tell AI-written from human-written work.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "India's chip ambitions hit a wall despite government backing",
+        "summary": "India wants to become a semiconductor powerhouse but experts say it will take far longer than Taiwan or South Korea took, exposing a painful lag in infrastructure and expertise. The global race for chip self-sufficiency is heating up\u2014and India is running behind.",
+        "source": "BBC Technology"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-06T08:00:06.352258+00:00",
     "headline": "AI firms discover encryption flaws; confusion and panic spread faster than the actual threat",
     "bullets": [
