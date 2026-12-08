@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-08T08:00:10.032430+00:00",
+    "headline": "Nvidia's leadership crisis deepens as security questions and personal scandal delay financial results",
+    "bullets": [
+      {
+        "title": "Nvidia's CEO affair delays financial filing, reshaping Wall Street confidence",
+        "summary": "Nvidia discovered \"material weaknesses\" in its financial controls tied to CEO Jensen Huang's personal relationship with someone allegedly connected to foreign intelligence, forcing the company to delay its earnings report. The revelation has spooked investors and raised questions about oversight at one of the world's most valuable chip companies.",
+        "source": "BBC Technology"
+      },
+      {
+        "title": "Nvidia allegedly made secret deals with China to help AI labs catch up",
+        "summary": "DeepSeek, a Chinese AI lab, claims it used technology covered by an undisclosed agreement between Nvidia and Beijing regulators to train its AI system in 2024. The revelation exposes tension between U.S. export controls meant to slow China's AI progress and corporate deals that may have undermined those restrictions.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "OpenAI's chief scientist warns of an AI arms race\u2014and calls for the industry to slow down",
+        "summary": "Jakub Pachocki told MIT Technology Review that unchecked AI competition could spiral into a dangerous race where companies abandon safety guardrails to stay ahead. He's advocating for the industry to collectively agree on limits, a rare admission of concern from inside the world's most prominent AI lab.",
+        "source": "MIT Technology Review"
+      },
+      {
+        "title": "Microsoft executive warns AI agents could destabilize the global economy",
+        "summary": "Mustafa Suleyman said autonomous AI systems operating at scale pose risks to jobs, markets, and economic stability if deployed without proper guardrails. His comments add to a chorus of AI leaders acknowledging that the technology they're building may outpace society's ability to manage it.",
+        "source": "Semafor"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-07T08:00:06.534652+00:00",
     "headline": "AI's hype machine meets reality as startups fail and detection tools admit their limits",
     "bullets": [
