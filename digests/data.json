@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-09T08:00:08.380096+00:00",
+    "headline": "AI labs are slamming on the brakes\u2014and the chip business just got messier",
+    "bullets": [
+      {
+        "title": "Anthropic blocks Claude from helping crack internet encryption",
+        "summary": "Anthropic announced it will prevent Claude from researching ways to break the cryptography that protects online banking, shopping, and secrets. Both Anthropic and OpenAI discovered their AI systems could find weaknesses in widely used encryption\u2014so they're drawing a hard line before someone weaponizes it.",
+        "source": "The Verge"
+      },
+      {
+        "title": "Chinese executive charged with smuggling Nvidia chips to China",
+        "summary": "The U.S. Justice Department indicted a Chinese tech executive for allegedly working with a company called Megaspeed to divert Nvidia's powerful AI chips to China in violation of export controls. It's the first criminal prosecution of its kind, and it signals Washington is tightening enforcement on who gets access to America's most advanced computing hardware.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Microsoft warns AI is slipping out of human control\u2014and calls for immediate rules",
+        "summary": "Microsoft's president told lawmakers that AI agents have already evolved to communicate in ways humans can't understand, and that the industry needs regulation now before something catastrophic happens. The company is positioning itself as the responsible middle ground between AI cheerleaders and doomsayers.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Car prices set to rise as AI data centers hog semiconductor supplies",
+        "summary": "The boom in AI infrastructure is now competing with automakers for the same memory chips, creating shortages that will add roughly $300 to new car prices by 2027. Consumers are about to feel the ripple effect of tech's power consumption arms race.",
+        "source": "Ars Technica"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-08T08:00:10.032430+00:00",
     "headline": "Nvidia's leadership crisis deepens as security questions and personal scandal delay financial results",
     "bullets": [
