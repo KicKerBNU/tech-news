@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-10T08:00:09.785932+00:00",
+    "headline": "AI safety gets real: companies deploy guardrails while quantum threats loom",
+    "bullets": [
+      {
+        "title": "OpenAI and Anthropic add emergency brakes to stop ChatGPT from helping plan violence",
+        "summary": "OpenAI is now pausing or warning users in conversations that show persistent interest in harming others\u2014using automated in-chat alerts and temporary account freezes. The move signals that AI labs are moving from abstract safety talk to actual interventions in live products.",
+        "source": "The Verge"
+      },
+      {
+        "title": "Google launches AI agents that play nice with rivals' software",
+        "summary": "Google's new Gemini 'minis' agents work inside Microsoft 365 and Slack, and Google says they'll support models from OpenAI and Anthropic too\u2014not just its own. This is a rare moment of interoperability in AI: instead of locking users in, Google is betting on being everywhere.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Quantum computing is coming\u2014and Wall Street wants you to buy security first",
+        "summary": "Deutsche Bank is flagging Lattice Semiconductor as a pick for \"post-quantum\" security, as advances in quantum computing threaten today's encryption methods. The race to protect data before quantum computers crack it is now a mainstream investor story.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Families blame ChatGPT after teenagers' deaths; doctors sound alarm",
+        "summary": "Parents of two teenagers are pushing for greater awareness of AI risks after their sons' deaths, arguing young people are treating chatbots as trusted friends without understanding the dangers. The incident exposes a gap between AI's capabilities and how vulnerable users\u2014especially children\u2014interact with it.",
+        "source": "BBC Technology"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-09T08:00:08.380096+00:00",
     "headline": "AI labs are slamming on the brakes\u2014and the chip business just got messier",
     "bullets": [
