@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-11T08:00:09.194206+00:00",
+    "headline": "Nvidia faces Capitol Hill heat as chip export controls stall, while AI safety warnings escalate",
+    "bullets": [
+      {
+        "title": "Nvidia CEO apologizes to Congress but lawmakers say he's dodging the real issues",
+        "summary": "Jensen Huang told the House Intelligence Committee that Nvidia will tighten control over its AI chips to prevent smuggling to China\u2014but lawmakers said his answers were evasive and didn't address core security concerns. The company's stock has now given back nearly all gains from his earlier hero's welcome, signaling investor doubt.",
+        "source": "Semafor"
+      },
+      {
+        "title": "Congress can't agree on blocking AI chip exports to China before year-end",
+        "summary": "Bills designed to prevent Nvidia and AMD from selling advanced AI chips to China are stuck in legislative limbo as the defense authorization measure fails to advance. This leaves a major national security gap open heading into 2027.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Anthropic warns that AI catastrophe risks have gotten worse since August",
+        "summary": "The Claude creator says dangers from AI systems that might misalign with human intent\u2014or start building better versions of themselves without oversight\u2014have significantly increased in just four months. This adds pressure on regulators and companies to move faster on safety guardrails.",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "ChatGPT spots a stroke in real time during a tech support chat",
+        "summary": "The AI flagged that a user's jumbled typing and confusion looked like symptoms of a medical emergency and told him to seek immediate help. The user confirmed he was having a stroke\u2014a reminder that AI tools now touch life-or-death moments in ordinary conversations.",
+        "source": "BBC Technology"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-10T08:00:09.785932+00:00",
     "headline": "AI safety gets real: companies deploy guardrails while quantum threats loom",
     "bullets": [
