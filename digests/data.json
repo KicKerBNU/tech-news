@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-12T22:30:59.518652+00:00",
+    "headline": "AI's hidden costs, insider revolts, and the security clock ticking down",
+    "bullets": [
+      {
+        "title": "OpenAI hides the real environmental toll of AI behind misleading metrics",
+        "summary": "OpenAI is measuring its water and power use through odd comparisons\u2014sesame seeds, TV minutes\u2014that obscure how much damage its data centers actually do to local communities. This matters because the AI boom is quietly reshaping infrastructure worldwide, and companies aren't being honest about what that costs.",
+        "source": "The Verge"
+      },
+      {
+        "title": "OpenAI insiders go public: competitive pressure killed safety work",
+        "summary": "Former safety employees from OpenAI and Anthropic are now lobbying lawmakers to slow AI development, saying internal pressure to move fast undermined their ability to prevent harms. This marks a rare crack in the facade\u2014people who built these systems are losing faith in how they're being run.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Bill Gates warns cyberattacks will hit weekly as AI spreads",
+        "summary": "Microsoft's co-founder says the same AI tools fueling business will make hacking easier and faster, turning breaches from rare events into routine ones. The broader message: companies need to rethink security infrastructure before attackers do.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Europe launches homegrown energy startups to power its AI race",
+        "summary": "European companies are betting billions on batteries, storage, and synthetic fuels to avoid depending on global supply chains for AI power. This reveals a geopolitical reality: whoever controls the energy controls who gets to run AI.",
+        "source": "CNBC"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-11T08:00:09.194206+00:00",
     "headline": "Nvidia faces Capitol Hill heat as chip export controls stall, while AI safety warnings escalate",
     "bullets": [
