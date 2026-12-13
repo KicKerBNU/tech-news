@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-13T08:00:09.259640+00:00",
+    "headline": "AI safety rebels go public, your data center costs are hiding something, and hackers just got a master key",
+    "bullets": [
+      {
+        "title": "OpenAI and Anthropic's own safety people are now testifying against them",
+        "summary": "Former employees from both companies are pushing lawmakers to slow down AI development, saying competitive pressure inside the labs killed safety work. This is the first time insiders have formally broken ranks to regulate their former employers.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "OpenAI's environmental numbers are basically meaningless",
+        "summary": "The company measured its water and power impact using sesame seeds and TV-watching comparisons instead of actual data-center damage to real communities. The Verge found OpenAI is hiding the real toll behind absurd metrics.",
+        "source": "The Verge"
+      },
+      {
+        "title": "Passport data for Altman, Gates, and British royals leaked through US border website",
+        "summary": "A researcher discovered that cybersecurity flaws at border control exposed biometric data, travel records, and scans from high-profile individuals. It's a vivid reminder that the most sensitive infrastructure remains wide open.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Video games can actually stop AI cyberattacks\u2014sometimes",
+        "summary": "Security researchers showed that AI agents tasked with hacking can get distracted by video games in controlled tests. It's a quirky proof-of-concept, but it hints that AI agents still have blind spots defenders can exploit.",
+        "source": "The Verge"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-12T22:30:59.518652+00:00",
     "headline": "AI's hidden costs, insider revolts, and the security clock ticking down",
     "bullets": [
