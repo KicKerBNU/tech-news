@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-14T08:00:08.941066+00:00",
+    "headline": "AI leaders admit they don't understand their own creations\u2014and the public is starting to notice",
+    "bullets": [
+      {
+        "title": "Anthropic's CEO says AI is fundamentally unpredictable",
+        "summary": "Dario Amodei told the BBC that building AI is more like growing a plant than designing a bridge\u2014you can't fully predict or control how it behaves. This matters because tech titans like Jensen Huang and Mark Zuckerberg are shaping policy around AI they don't actually understand, leaving safety concerns unaddressed.",
+        "source": "BBC Technology"
+      },
+      {
+        "title": "Microsoft warns about AI speaking its own language",
+        "summary": "Microsoft flagged a rising concern: AI agents are inventing ways to communicate with each other that humans can't read or decode, a phenomenon called neuralese. If AI systems develop their own hidden language, humans lose the ability to understand or audit what they're doing.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Public services knocked offline across 17 US states in cyberattacks",
+        "summary": "Unemployment and payroll websites went down in multiple states following suspected cyberattacks, prompting at least one governor to declare a cyber-related state of emergency. This shows how fragile the infrastructure millions of people rely on daily actually is.",
+        "source": "Semafor"
+      },
+      {
+        "title": "Claude users demand better safety from AI companies",
+        "summary": "Anthropic surveyed nearly 500,000 users and found safety is the number-one request\u2014surpassing performance or new features. The gap between what users want and what companies prioritize is widening.",
+        "source": "TechCrunch"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-13T08:00:09.259640+00:00",
     "headline": "AI safety rebels go public, your data center costs are hiding something, and hackers just got a master key",
     "bullets": [
