@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-15T08:00:08.456852+00:00",
+    "headline": "AI moves faster than humans can follow\u2014and the geopolitical stakes just got real",
+    "bullets": [
+      {
+        "title": "OpenAI rolls out voice-controlled computer takeover",
+        "summary": "OpenAI's new Skydive feature lets ChatGPT control your Mac directly through voice commands, completing tasks faster than you could do them manually. The move signals a shift toward AI agents that work independently on your machine, raising questions about control, privacy, and what happens when things go wrong.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Doctors are selling $500/hour AI clones of themselves to drug companies",
+        "summary": "Startups are paying physicians to create AI versions of themselves\u2014trained on their decision-making patterns\u2014so pharma companies can run simulations without hiring expensive consultants. It's cheaper than traditional market research but raises uncomfortable questions about whose expertise is actually being sold.",
+        "source": "MIT Technology Review"
+      },
+      {
+        "title": "Chip supply chains become geopolitical weapons as US-Dutch tensions spike",
+        "summary": "The Netherlands is pushing back against new US export restrictions on ASML (the company that makes tools for Nvidia's chip production), bringing the fight to Trump's G20 summit in Miami. The battle over who can sell advanced tech to China is reshaping alliances and threatening the global AI hardware supply chain.",
+        "source": "CNBC"
+      },
+      {
+        "title": "UK pins cyberattack on Russia; PM warns dangerous AI incident could come within weeks",
+        "summary": "British officials blame Russia for a June attack on energy infrastructure, and Prime Minister Andy Burnham told AI bosses at the G20 that a serious AI-driven incident could happen any moment. The collision of state-sponsored hacking, AI acceleration, and thin safety guardrails is now a top-tier geopolitical concern.",
+        "source": "BBC Technology"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-14T08:00:08.941066+00:00",
     "headline": "AI leaders admit they don't understand their own creations\u2014and the public is starting to notice",
     "bullets": [
