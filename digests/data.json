@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-16T08:00:08.832479+00:00",
+    "headline": "AI safety firms raise big money, but cyberattacks and power plays raise bigger questions",
+    "bullets": [
+      {
+        "title": "Trump's cyber chief invested in Anthropic after Pentagon blacklisted it",
+        "summary": "Pete Hegseth, Trump's choice to lead cyber policy, owns stock in Anthropic\u2014the same company the Pentagon banned over refusal to help with military AI use. The conflict raises questions about whether policy will be shaped by personal financial interests rather than national security strategy.",
+        "source": "CNBC"
+      },
+      {
+        "title": "AI safety startup Irregular raises $200M as cyberattacks spike",
+        "summary": "Irregular, a startup that tests whether AI systems behave safely, just landed a major funding round amid growing breaches at Allstate, Woolworths, and elsewhere. As AI-powered attacks become real, companies are betting heavily on tools to understand and audit their own systems before they go wrong.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Russia used AI to recruit soldiers from Africa and Latin America for Ukraine war",
+        "summary": "Anthropic, OpenAI, and Meta revealed a coordinated Russian operation that deployed AI to impersonate recruiters and lure men into military service. The finding shows state actors are weaponizing AI at scale\u2014not just for hacking, but for social manipulation.",
+        "source": "Semafor"
+      },
+      {
+        "title": "Trump rejects global AI regulation as breaches pile up",
+        "summary": "While cyberattacks hit Australian retailers and US insurers, Trump said no to international AI oversight bodies. The move leaves tech companies largely self-regulating just as AI systems become powerful enough to cause real harm across borders.",
+        "source": "Semafor"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-15T08:00:08.456852+00:00",
     "headline": "AI moves faster than humans can follow\u2014and the geopolitical stakes just got real",
     "bullets": [
