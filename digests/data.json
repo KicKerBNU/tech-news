@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-17T08:00:08.820324+00:00",
+    "headline": "AI's money problem gets real: labs burning billions while safety cuts corners",
+    "bullets": [
+      {
+        "title": "Anthropic needs $17 billion just to buy chips as AI funding hits a wall",
+        "summary": "Anthropic is seeking a massive new round specifically to purchase Nvidia processors, testing whether Wall Street will keep bankrolling an increasingly expensive buildout with uncertain returns. This signals the AI arms race is running into hard financial limits, which could slow down both the companies chasing it and the safety guardrails that should accompany it.",
+        "source": "Semafor"
+      },
+      {
+        "title": "Former researchers say OpenAI and Anthropic cut corners on safety to stay competitive",
+        "summary": "Sworn statements from ex-employees allege that competitive pressure and employee financial incentives led both companies to bend their own safety standards. The allegations raise a crucial question: if companies are racing and burning cash, are they skipping the checks that protect the public?",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "US states sue OpenAI, Anthropic, and Google over 'ultrahazardous' AI without safety guardrails",
+        "summary": "Multiple states are demanding that AI firms be held legally liable for harms their models cause and must implement mandatory safety measures. This is the first real attempt to treat AI companies like any other high-risk industry and force accountability.",
+        "source": "BBC Technology"
+      },
+      {
+        "title": "Google drops plan to force AI summaries into school search tools after FTC pressure\u2014and pays $1 billion",
+        "summary": "Google had wanted to automatically include AI-generated summaries in school-focused search products, but reversed course after parent and regulator pushback, ceding control back to schools and families. The settlement shows that at least in education, public pressure can still pump the brakes on AI rollout.",
+        "source": "Ars Technica"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-16T08:00:08.832479+00:00",
     "headline": "AI safety firms raise big money, but cyberattacks and power plays raise bigger questions",
     "bullets": [
