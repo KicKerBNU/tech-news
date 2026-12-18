@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-18T08:00:09.775659+00:00",
+    "headline": "AI arms race hits reality: chip smuggling busts, cyberattacks explode, and power grids strain under data centers",
+    "bullets": [
+      {
+        "title": "Commerce Secretary wants kill switches on AI chips to stop China smuggling",
+        "summary": "Howard Lutnick told Congress he'll require chipmakers to add software that can remotely disable graphics processors if they're illegally exported to China. It's a dramatic escalation of tech export controls after $200 million in Nvidia chips were stolen from California cargo thieves this week.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Hackers are using AI to attack faster than defenders can patch",
+        "summary": "Microsoft and Amazon told the BBC the tech industry is drowning in cyberattacks, with an explosion of AI-powered break-ins in the last two months hitting major brands and services. The speed of AI-driven hacking now outpaces the time it takes security teams to respond.",
+        "source": "BBC Technology"
+      },
+      {
+        "title": "Meta's Louisiana AI data center will need seven new power plants burning gas",
+        "summary": "To run a massive AI computing facility, Meta is pushing a utility to build multiple new fossil fuel power plants in rural Louisiana, raising questions about who bears the environmental and cost burden. Congress just passed a permitting law meant to speed up data center construction\u2014and this is test case one.",
+        "source": "The Verge"
+      },
+      {
+        "title": "Anthropic offers $100 million to scientists willing to let AI guide their research",
+        "summary": "The AI lab will fund scientists to pursue biology discoveries its Claude model suggests, but the move has critics worried that AI systems shouldn't be setting research priorities for human scientists. It signals where Anthropic sees the next frontier: using AI not just to assist, but to propose what humans should study.",
+        "source": "Wired"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-17T08:00:08.820324+00:00",
     "headline": "AI's money problem gets real: labs burning billions while safety cuts corners",
     "bullets": [
