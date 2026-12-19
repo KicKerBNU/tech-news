@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-19T08:00:08.657182+00:00",
+    "headline": "AI's hidden climate cost and the encryption race against quantum computers",
+    "bullets": [
+      {
+        "title": "Data centers' methane problem is worse than anyone thought",
+        "summary": "Tech companies building AI infrastructure are turning to gas engines that pump out methane, a greenhouse gas far more potent than carbon dioxide. This means the race for AI computing power is quietly becoming an environmental gamble that could dwarf earlier climate concerns about data centers.",
+        "source": "MIT Technology Review"
+      },
+      {
+        "title": "Microsoft and AI labs scramble to encrypt against quantum threats by 2027",
+        "summary": "The NSA warned that future quantum computers could crack today's encryption, prompting Microsoft to accelerate plans for quantum-resistant security\u2014and OpenAI and Anthropic just admitted their own researchers found weaknesses while testing unreleased models. If you use cloud services or store sensitive data, the crypto protecting it may already be on borrowed time.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Feds blacklist chip smugglers as Commerce Secretary faces Senate fury",
+        "summary": "After a contentious hearing where senators accused Commerce Secretary Lutnick of botching AI chip export controls, the department moved fast: blacklisting dozens of companies including Megaspeed Indonesia for diverting Nvidia chips to China. The political will to crack down on AI chip diversions is now real, and enforcement is accelerating.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Autonomous trucks hit the road for real work",
+        "summary": "Kodiak AI's self-driving 18-wheeler just started hauling actual freight for Ikea in Texas without a human driver on board. It's no longer a demo\u2014autonomous trucking is moving cargo and reshaping a job that employs millions.",
+        "source": "Semafor"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-18T08:00:09.775659+00:00",
     "headline": "AI arms race hits reality: chip smuggling busts, cyberattacks explode, and power grids strain under data centers",
     "bullets": [
