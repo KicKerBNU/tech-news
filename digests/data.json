@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-20T08:00:09.461601+00:00",
+    "headline": "AI security crunch hits hard as cyberattacks accelerate and government agencies fall under siege",
+    "bullets": [
+      {
+        "title": "Feds and AI labs warn: move to new encryption now or face quantum threat",
+        "summary": "Anthropic and OpenAI jointly urged the US government to adopt post-quantum cryptography standards after their researchers found weaknesses in current encryption while testing unreleased AI models. The window to switch encryption methods before quantum computers become powerful enough to break today's security is narrowing fast.",
+        "source": "Anthropic News"
+      },
+      {
+        "title": "CISOs are panicking as AI-powered cyberattacks overwhelm defenses",
+        "summary": "Security leaders report a surge in AI-driven attacks that move faster than teams can patch and defend, with many believing worse is coming. The combination of AI automation and human attackers is pushing cybersecurity professionals to the breaking point.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "US government systems go dark amid active cyberattack",
+        "summary": "The State Department took systems offline after detecting exploitation of a critical Windows vulnerability, joining Australia's Department of Home Affairs as recent high-profile targets. The timing underscores how exposed critical infrastructure remains even as AI accelerates attacker capabilities.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "FTC and DOJ crack down on AI talent raids disguised as acquisitions",
+        "summary": "Federal regulators said they will now scrutinize \"reverse acquihires\"\u2014deals where large tech companies buy startups mainly for their employees and code rather than independent operations. The move signals antitrust enforcers are watching how giants like Meta, Google, and OpenAI assemble AI talent.",
+        "source": "The Verge"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-19T08:00:08.657182+00:00",
     "headline": "AI's hidden climate cost and the encryption race against quantum computers",
     "bullets": [
