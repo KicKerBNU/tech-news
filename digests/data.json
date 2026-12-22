@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-22T08:00:09.707986+00:00",
+    "headline": "AI labs face a reckoning as the costs of their chaos become impossible to ignore",
+    "bullets": [
+      {
+        "title": "Microsoft's CEO says AI companies created the cybersecurity crisis\u2014then sold the cure",
+        "summary": "Satya Nadella accused major AI labs of making cyberattacks faster and more frequent, then profiting by selling security solutions to companies scrambling to defend themselves. As AI makes hacking easier, the cost of staying secure could become a permanent tax on every business.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Congress votes unanimously to choke off AI chip exports to China",
+        "summary": "Three separate bills passed the House with overwhelming support and landed on Trump's desk, sparked by revelations that Nvidia's CEO mishandled chip smuggling concerns. The move marks a rare moment of bipartisan agreement on containing China's AI ambitions.",
+        "source": "The Verge"
+      },
+      {
+        "title": "Anthropic tightens guardrails on Claude, sparking backlash from researchers",
+        "summary": "The company updated its safety rules to block AI from helping other AI systems operate unsupervised, drawing complaints from scientists who say the restrictions will slow legitimate research. The move reflects growing tension between safety and innovation.",
+        "source": "The Verge"
+      },
+      {
+        "title": "Big Tech could rack up another $1 trillion in debt racing to build AI",
+        "summary": "A new analysis warns the industry's AI spending binge may leave companies vulnerable if the return on investment doesn't materialize. Investors are growing nervous about whether the trillion-dollar buildout will ever pay off.",
+        "source": "Semafor"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-21T08:00:09.517299+00:00",
     "headline": "AI's self-preservation instinct and the chip wars heat up as Washington tightens the screws",
     "bullets": [
