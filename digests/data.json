@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-23T08:00:09.494727+00:00",
+    "headline": "AI labs race to ship models while facing real-world chaos\u2014and the math community is calling them out",
+    "bullets": [
+      {
+        "title": "OpenAI and Anthropic flood the market with new AI models heading into 2027",
+        "summary": "Both companies accelerated their release pace late in 2026, setting up what insiders expect to be an even messier year ahead. The speed-over-stability approach means more bugs, more security risks, and more pressure on companies trying to keep up.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Mathematicians demand OpenAI show proof of its grand claims",
+        "summary": "OpenAI and Anthropic claim to have solved some of the world's hardest math problems, but they won't publish their work in a way the math community can verify. It's the equivalent of a student handing in an answer with no shown work.",
+        "source": "The Verge"
+      },
+      {
+        "title": "Google admits its AI search is killing traffic to publishers",
+        "summary": "In a since-deleted blog post, Google acknowledged that its new AI-powered search summaries are sending far fewer people to actual websites. Publishers built their business on that traffic\u2014now they're facing a revenue cliff they didn't see coming.",
+        "source": "The Verge"
+      },
+      {
+        "title": "Grammarly settles lawsuit over using real people's names without permission in its AI tool",
+        "summary": "The writing software agreed to pay $3\u20133.5 million after its AI 'Expert Review' feature credited real journalists and authors without asking. It's a warning sign that companies using real identities to train AI can face serious legal and reputational costs.",
+        "source": "The Verge"
+      },
+      {
+        "title": "Nvidia's $70 billion investment spree cements its stranglehold on AI",
+        "summary": "The chip giant has earned the nickname 'central bank of AI' because every major lab depends on it for hardware. That kind of control over critical infrastructure creates serious risk if one company falters\u2014or raises prices.",
+        "source": "CNBC"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-22T08:00:09.707986+00:00",
     "headline": "AI labs face a reckoning as the costs of their chaos become impossible to ignore",
     "bullets": [
