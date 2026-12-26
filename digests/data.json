@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-26T08:00:09.987610+00:00",
+    "headline": "Bots now outnumber humans online, hackers are getting faster, and AI safety experts are walking out",
+    "bullets": [
+      {
+        "title": "Bots Have Taken Over the Internet",
+        "summary": "Cloudflare's annual report shows automated requests now make up 60% of all web traffic, and the gap is widening\u2014bots grew 94% this year while human traffic grew only 27%. This means the internet is becoming harder for regular people to navigate, with more fake accounts, spam, and fraudulent activity mixed in with real content.",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Hackers Are Using AI to Move Faster Than Security Teams Can Defend",
+        "summary": "Cybersecurity experts say AI is accelerating attacks, though hackers still rely on old-school tactics like stolen passwords and phishing emails\u2014just deployed at inhuman speed. The gap between how fast attacks happen and how fast defenses can patch vulnerabilities is widening, leaving companies and workers at growing risk.",
+        "source": "CNBC"
+      },
+      {
+        "title": "AI Safety Researchers Are Quitting Over Speed",
+        "summary": "More AI researchers are leaving their jobs because they believe AI development is moving too fast for safety checks to keep up, triggering a broader push for regulation. This brain drain could slow progress on safety guardrails just as AI systems become more powerful and deployed in real-world jobs and infrastructure.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "German Voice Actors Fear AI Will Replace Them",
+        "summary": "Hundreds of dubbing actors in Germany are fighting a new contract they believe could eventually replace them with AI-generated voices. The case signals a wider anxiety across creative industries about whether AI will hollow out skilled jobs entirely.",
+        "source": "BBC Technology"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-25T08:00:09.553451+00:00",
     "headline": "AI's wild year ends with safety concerns, chip wars, and a court telling Meta to stop",
     "bullets": [
