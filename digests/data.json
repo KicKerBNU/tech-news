@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-27T08:00:09.116861+00:00",
+    "headline": "Your phone will need updates more often, North Korea is hacking crypto with AI, and your security job just got harder",
+    "bullets": [
+      {
+        "title": "Phone updates are about to get a lot more frequent",
+        "summary": "AI tools are now finding software flaws so fast that Apple, Google, and other phone makers are overhauling how often they push updates to your device. This means more notifications, more reboots, and more friction in your daily routine\u2014but also better protection against attacks that move at AI speed.",
+        "source": "Wired"
+      },
+      {
+        "title": "North Korean hackers are using AI to steal cryptocurrency",
+        "summary": "North Korean cyber criminals have compromised workers at major crypto exchanges using AI-powered social engineering and hacking techniques, with one breach hitting a $6.3 billion hack at Binance. The combination of AI automation and human psychology is making these attacks far harder to defend against.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Cybersecurity is becoming the investment play of 2027",
+        "summary": "Early-stage venture investors are now calling weaponized AI the top reason to bet big on cybersecurity startups next year. The logic is simple: as attackers get smarter and faster with AI, the market for defense will explode.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Claude is quietly storing nearly 24 GB of data on your Mac",
+        "summary": "A developer's audit found that Anthropic's Claude Desktop application is storing 23.6 GB on local machines\u2014including a full Ubuntu virtual machine\u2014most of which is not user data. Users who try to delete it find it immediately reinstalls, raising questions about transparency and storage bloat.",
+        "source": "InfoQ"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-26T08:00:09.987610+00:00",
     "headline": "Bots now outnumber humans online, hackers are getting faster, and AI safety experts are walking out",
     "bullets": [
