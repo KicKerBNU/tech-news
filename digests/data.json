@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-28T08:00:10.393117+00:00",
+    "headline": "AI is reshaping labor markets while tech companies race to fix a looming encryption crisis",
+    "bullets": [
+      {
+        "title": "South Korea's AI boom is reshaping who gets hired and how much they earn",
+        "summary": "South Korea's AI explosion in 2026 changed semiconductor worker pay, drew waves of students into chip degrees, and brought AI into everyday public services and entertainment. This signals how quickly AI adoption can reshape entire job markets and education priorities in a single year.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Google and OpenAI are quietly blocking their AI from weakening your encryption",
+        "summary": "Both companies discovered that their unreleased AI models could inadvertently weaken modern encryption\u2014the security that protects your bank accounts and private messages. They've now added guardrails to prevent this and are pushing the US government to adopt new encryption standards before the problem spreads.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Singapore charges company in $162 million Nvidia chip smuggling case",
+        "summary": "Prosecutors allege that Megaspeed conspired to illegally transfer 576 Nvidia servers worth $162 million, marking a rare criminal case over AI chip trafficking. The case reveals how valuable\u2014and contested\u2014advanced computing hardware has become in geopolitical competition.",
+        "source": "CNBC"
+      },
+      {
+        "title": "India's courts are drowning in 50 million pending cases\u2014AI might be the only way out",
+        "summary": "India's judicial system is so backlogged that cases can take decades to resolve, but new AI tools like Adalat AI and Nyaay AI are being tested to help speed up legal work. The experiment shows how AI could reshape access to justice in countries where court delays are a defining feature of life.",
+        "source": "BBC Technology"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-27T08:00:09.116861+00:00",
     "headline": "Your phone will need updates more often, North Korea is hacking crypto with AI, and your security job just got harder",
     "bullets": [
