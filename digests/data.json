@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-29T08:00:09.740112+00:00",
+    "headline": "AI is reshaping 2027: startups face copycat pressure, workers get new security jobs, and your bank login just became a liability",
+    "bullets": [
+      {
+        "title": "When big AI companies steal your roadmap",
+        "summary": "OpenAI and Anthropic are moving fast into new markets, forcing smaller AI startups to rethink their survival strategy. For founders, the lesson is clear: speed and differentiation matter more than just being first with an idea.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "AI's messy gift to workers: more security holes to patch",
+        "summary": "AI isn't killing jobs yet, but it's squeezing junior programmers while creating real work for people who defend against cyber threats. The 2027 job market rewards those who can fix what AI breaks.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "UK warns people not to give AI agents their bank logins",
+        "summary": "Britain's financial regulator is telling consumers to stop sharing banking credentials with AI assistants and warning tech firms they could face enforcement action if AI agents provide financial services without proper oversight. It's a sign that regulators are catching up to what startups are already building.",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "Trump lets tougher chip export controls become law without his signature",
+        "summary": "The president refused to sign a bill limiting China's access to advanced AI chips but allowed it to become law anyway\u2014a political move that keeps the U.S.-China tech cold war alive while letting him avoid the blame. The real battle over who gets advanced semiconductors is just beginning.",
+        "source": "The Verge"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-28T08:00:10.393117+00:00",
     "headline": "AI is reshaping labor markets while tech companies race to fix a looming encryption crisis",
     "bullets": [
