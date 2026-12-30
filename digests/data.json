@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-30T08:00:09.402447+00:00",
+    "headline": "Google's AI gets hacked, Anthropic kills a privacy test, and your gaming console might be training AI on your data",
+    "bullets": [
+      {
+        "title": "Google confirms hackers stole Gemini AI code",
+        "summary": "Google admitted that attackers broke into its systems and stole source code from two of its Gemini AI models in a rare public disclosure of a major breach. This marks one of the biggest security failures at a leading AI company and raises immediate questions about whether other stolen code is already being sold or leaked.",
+        "source": "Semafor"
+      },
+      {
+        "title": "Anthropic quietly ended a data-collection test on Claude Desktop",
+        "summary": "Anthropic shut down a fraud-detection experiment that was collecting device data from users without clear upfront consent, backing away after privacy complaints erupted. The move exposes tension between AI safety labs' desire to test real-world behavior and user expectations of transparency.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Sony was quietly training AI on PlayStation user data for months",
+        "summary": "PlayStation users discovered that Sony may have been using their personal data to train AI systems since at least October, only notifying players last week. For anyone who assumed their gaming console wasn't feeding a corporate AI pipeline, the timing gap is a wake-up call.",
+        "source": "The Verge"
+      },
+      {
+        "title": "Meta's AI chief says humans are 'stupid' and won't need to work",
+        "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told startup founders at a private event that AI will eventually outrun human capabilities and render human labor obsolete. The leaked comments highlight the stark divide between how tech leaders privately talk about AI's future and what they say in public.",
+        "source": "The Verge"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-29T08:00:09.740112+00:00",
     "headline": "AI is reshaping 2027: startups face copycat pressure, workers get new security jobs, and your bank login just became a liability",
     "bullets": [
