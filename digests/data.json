@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-31T08:00:09.273434+00:00",
+    "headline": "AI's security crisis spreads to supply chains and power grids as hackers weaponize new tools",
+    "bullets": [
+      {
+        "title": "SpaceX caught training its own AI by copying Anthropic's Claude",
+        "summary": "Elon Musk's engineers were secretly using Anthropic's Claude to build their own AI model\u2014a practice called distillation\u2014until Anthropic discovered it and cut off access last month. This shows how the race to build AI is creating messy legal and ethical gray areas, with companies mining competitors' work to accelerate their own development.",
+        "source": "Semafor"
+      },
+      {
+        "title": "Germany's power grid under daily cyber attack as AI arms the hackers",
+        "summary": "The head of Germany's largest power transmission network warned that the electrical grid faces cyber and physical threats every single day, with advanced AI making attacks cheaper and easier to launch at scale. When hackers can automate attacks, critical infrastructure that affects millions of people becomes a sitting target.",
+        "source": "Semafor"
+      },
+      {
+        "title": "Nvidia-backed AI compute companies face a rough 2027 as their biggest backer pulls back",
+        "summary": "The \"neoclouds\"\u2014companies that buy expensive Nvidia chips and rent computing power to AI labs\u2014were built with Nvidia's heavy financial backing, but that support is now uncertain. If Nvidia stops propping up the ecosystem, scores of startups could face a funding cliff just as competition intensifies.",
+        "source": "The Verge"
+      },
+      {
+        "title": "Oracle and Broadcom team up to build custom chips for OpenAI, cutting Nvidia's lock on the market",
+        "summary": "Oracle is in talks to get $15.7 billion in financing from Broadcom to buy custom processors designed specifically for OpenAI, which could then lease them back. This could break Nvidia's near-total control over the hardware powering AI labs\u2014a shift that could reshape the entire industry's economics.",
+        "source": "CNBC"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-30T08:00:09.402447+00:00",
     "headline": "Google's AI gets hacked, Anthropic kills a privacy test, and your gaming console might be training AI on your data",
     "bullets": [
