@@ -1,5 +1,26 @@
 [
   {
+    "timestamp": "2027-01-01T08:00:09.374188+00:00",
+    "headline": "AI companies hire outside cops; Tesla's robots raise job fears; your AI agent needs a permission slip",
+    "bullets": [
+      {
+        "title": "AI labs agree to self-police under White House deal",
+        "summary": "OpenAI, Anthropic, and Meta signed a voluntary agreement with the Trump administration to hire independent safety auditors to check their work. It's a bet that industry can regulate itself faster than government can\u2014and a signal that Washington is willing to let them try.",
+        "source": "Semafor"
+      },
+      {
+        "title": "Tesla shows off humanoid robots as job-loss anxiety spreads",
+        "summary": "Tesla unveiled its humanoid robots while workers and economists are openly worried about AI automation eliminating jobs at scale. The timing underscores the tension between tech companies' ambitions and the real fear rippling through labor markets.",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "Giving AI agents access to your money and data is convenient\u2014and risky",
+        "summary": "Personal AI agents that can manage your finances and private information are rolling out, but security experts are flagging serious risks: privacy leaks, mistakes you can't undo, and accountability gaps when things go wrong. The convenience is real; so are the dangers.",
+        "source": "CNBC"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-31T08:00:09.273434+00:00",
     "headline": "AI's security crisis spreads to supply chains and power grids as hackers weaponize new tools",
     "bullets": [
