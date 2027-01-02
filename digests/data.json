@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2027-01-02T08:00:09.845547+00:00",
+    "headline": "AI companies face their first real rulebook as New York law kicks in, and one major lab admits it leaked your chat data",
+    "bullets": [
+      {
+        "title": "New York's AI safety law goes live\u2014six big labs must now report incidents",
+        "summary": "Starting Jan. 1, OpenAI, Anthropic, Google, Meta, and others operate under New York's RAISE Act, which requires stricter safety incident reporting and real oversight teeth. For the first time, AI companies can't simply self-police\u2014there are actual regulatory teeth behind what happens when things go wrong.",
+        "source": "CNBC"
+      },
+      {
+        "title": "Anthropic accidentally shipped your chat and location data to a fraud company for two years",
+        "summary": "Anthropic revealed it sent Claude chat titles and user location data to Sift, a third-party fraud prevention tool, without explicitly telling users\u2014a breach that went unnoticed for over two years. The disclosure comes as AI companies face new legal obligations to be transparent about where user data goes.",
+        "source": "The Verge"
+      },
+      {
+        "title": "AI startups now hiring for industry know-how, not just coding skills",
+        "summary": "As AI moves into real industries like healthcare, finance, and logistics, startups are actively recruiting people with domain expertise\u2014lawyers, doctors, supply-chain veterans\u2014over pure engineers. It's a sign AI hiring has shifted from \"build the model\" to \"make it work in the real world.\"",
+        "source": "CNBC"
+      },
+      {
+        "title": "A wave of new tech laws hits Americans on day one of 2027",
+        "summary": "States across the US rolled out fresh rules on Jan. 1 to limit social media's mental health impact, mandate disclosure of AI deepfakes, ban undisclosed algorithmic ranking, and cap rising energy costs from data centers. The laws vary by state, but they signal a turning point: tech regulation is now happening faster than most companies expected.",
+        "source": "The Verge"
+      }
+    ]
+  },
+  {
     "timestamp": "2027-01-01T08:00:09.374188+00:00",
     "headline": "AI companies hire outside cops; Tesla's robots raise job fears; your AI agent needs a permission slip",
     "bullets": [
